@@ -1,0 +1,6 @@
+{
+  "name": "Ishara Hub",
+  "description": "An Inclusive Egyptian Sign Language (ESL) Learning and Communication Platform for Deaf and Hard-of-Hearing People.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

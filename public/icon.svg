@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Ishara Hub">
+  <rect width="512" height="512" rx="96" fill="#193653"/>
+  <path d="M128 286c0-52 38-94 86-94h12c14 0 26 12 26 26v12h16v-46c0-14 11-26 26-26s26 12 26 26v54h16v-36c0-14 11-26 26-26s26 12 26 26v108c0 68-54 122-122 122h-36c-58 0-104-46-104-104v-38z" fill="#218C83"/>
+  <path d="M210 132c28-24 64-38 102-38 42 0 80 18 108 46" fill="none" stroke="#E8F1F7" stroke-width="22" stroke-linecap="round"/>
+  <path d="M238 168c19-14 42-22 68-22 28 0 54 10 74 28" fill="none" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="212" cy="316" r="24" fill="#FFFFFF"/>
+</svg>
